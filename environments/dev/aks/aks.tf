@@ -11,7 +11,7 @@ resource "azurerm_kubernetes_cluster" "aks" {
 
   default_node_pool {
     name                 = "system"
-    vm_size              = "Standard_D2s_v5"
+    vm_size              = "Standard_D2as_v4"
     vnet_subnet_id       = local.aks_subnet_id
     auto_scaling_enabled = true
     min_count            = 1
