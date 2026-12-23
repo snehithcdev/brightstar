@@ -19,3 +19,9 @@ data "terraform_remote_state" "shared" {
     use_azuread_auth     = true
   }
 }
+
+data "azurerm_resource_group" "brightstar" {
+  name = "rg-brightstar-aks-dev"
+}
+
+data "azurerm_client_config" "current" {}
